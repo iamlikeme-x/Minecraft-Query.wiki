@@ -7,7 +7,7 @@ The following are all the capabilities of the API:
 * Get Server Status
 * Get Server MOTD
 * Get Player Count
-* Get Server Player List
+* [Get Player List](https://github.com/LearnTP/Minecraft-Query/wiki/get-server-player-list)
     * Player Names [and tag afterwards (optional)]
     * Player Heads [2d]
     * Player Skins [2d]
