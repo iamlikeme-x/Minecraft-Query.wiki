@@ -24,3 +24,34 @@ Because we believe that you should have the power to output the results how you 
 And should you want Player Heads and Player Names, you will get this:
 
     `[["<img src='https://mcapi.ca/avatar/2d/mc_user1/100' alt='$i' class='head'>", "mc_user1"], ...]`
+
+
+***
+
+
+####So wuuutt...? I don't know how php works, how am I meant to output it?
+
+Bellow is a sample piece of code of how you **could** output it, but not necessarily **should** output it:
+
+    <?php
+    function getPlayers($player_names=true, $player_heads=true, $player_skins=false, $max=20){
+        $output = "";
+        $count = 0;
+        foreach(getPlayerList($player_names, $player_heads, $player_skins) as $i){
+            if($count > $max) {
+                break;
+            }
+            $output .= join("", $i) . "<br>";
+            $count += 1;
+        }
+        $output = substr($output,0,-4);
+        return $output;
+    }
+    ?>
+
+This function will return a list of <skin><head><name> as a string (one on each line), so all you need to do to get it to display on your page is:
+
+    <p><?php echo getPlayers(); ?></p> <!-- Names only, up to 20 players -->
+    <p><?php echo getPlayers(true,true,false,30); ?></p> <!-- Names and Heads only, up to 30 players -->
+
+Making sure you put true/false for the different options. (It will default to displaying a maximum of 20 names only)
