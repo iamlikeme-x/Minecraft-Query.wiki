@@ -54,4 +54,4 @@ This function will return a list of <skin><head><name> as a string (one on each 
     <p><?php echo getPlayers(); ?></p> <!-- Names only, up to 20 players -->
     <p><?php echo getPlayers(true,true,false,30); ?></p> <!-- Names and Heads only, up to 30 players -->
 
-Making sure you put true/false for the different options. (It will default to displaying a maximum of 20 names only)
+**Note:** _whilst we will do as much as we can to explain how to use our API, we cannot teach you to code. If you are experiencing an issue that is not to do with our API, please consult somewhere like stackoverflow for assistance. _
