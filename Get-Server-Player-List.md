@@ -18,7 +18,9 @@ Should you not input 3 Boolean values, so, for example, it looked like this: `ge
 
 #### Ok.... so what does it actualy output?
 Because we believe that you should have the power to output the results how you want, the function returns a 2d array. The array contains only what you need, so for example, should you request Player Names only, you will get an array that looks like this:
+
     `[[mc_user1],[mc_user2],...]`
+
 And should you want Player Heads and Player Names, you will get this:
 
     `[["<img src='https://mcapi.ca/avatar/2d/mc_user1/100' alt='$i' class='head'>", "mc_user1"], ...]`
